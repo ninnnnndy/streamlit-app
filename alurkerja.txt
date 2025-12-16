@@ -1,0 +1,19 @@
+ Cara Kerja Aplikasi:
+User membuka aplikasi → load data dari file JSON
+
+User navigasi via sidebar → update session state
+
+User berinteraksi (tambah/edit/hapus) → update data → save ke file
+
+Notifikasi muncul → feedback aksi → notifikasi dihapus
+
+Data persist antar session melalui file JSON
+
+Aplikasi ini membantu mahasiswa mengorganisir aktivitas akademik dan non-akademik dengan antarmuka yang sederhana namun fungsional.
+
+menjalankan aplikasi = python -m streamlit run app.py
+
+= Data persist" berarti aktivitas yang Anda input tidak akan hilang 
+meskipun Anda menutup browser, mematikan komputer, atau membuka aplikasi lagi besok,
+ karena data tersebut disimpan secara permanen di file activities.json.
+
